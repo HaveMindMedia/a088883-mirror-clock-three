@@ -1,3 +1,5 @@
+> **This repository has moved.** It now lives at [HaveMindMedia/oeis-mirror-clocks/a088883-mirror-clock-three](https://github.com/HaveMindMedia/oeis-mirror-clocks/tree/main/a088883-mirror-clock-three), with its full history. This copy is archived and read-only.
+
 # The mirror clock of 3 on OEIS A088883 and A088884
 
 [OEIS A088883](https://oeis.org/A088883): "Primes which when concatenated with their reverse and incremented by 2 yield a new prime."
